@@ -1,0 +1,25 @@
+Here are other students' answers from the same class on this question:
+- Student 1: {peer_1}
+- Student 2: {peer_2}
+- Student 3: {peer_3}
+- Student 4: {peer_4}
+- Student 5: {peer_5}
+
+Question:
+{question_text}
+
+Reference answer (standard of correctness):
+{reference_answer}
+
+Target student answer (grade THIS answer only):
+{target_answer}
+
+Use exactly one of these 5 labels:
+- correct
+- partially_correct_incomplete
+- contradictory
+- irrelevant
+- non_domain
+
+Return ONLY this JSON:
+{"label": "...", "confidence": 0.0, "brief_reason": "..."}

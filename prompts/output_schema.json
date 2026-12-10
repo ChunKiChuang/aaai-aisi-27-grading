@@ -1,0 +1,5 @@
+{
+  "label": "one of: correct, partially_correct_incomplete, contradictory, irrelevant, non_domain",
+  "confidence": 0.0,
+  "brief_reason": "one sentence"
+}

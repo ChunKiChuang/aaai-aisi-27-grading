@@ -1,0 +1,31 @@
+Other student answers (do not use them to change criteria):
+- Student 1: {peer_1}
+- Student 2: {peer_2}
+- Student 3: {peer_3}
+- Student 4: {peer_4}
+- Student 5: {peer_5}
+
+Question:
+{question_text}
+
+Reference answer (standard of correctness):
+{reference_answer}
+
+Target student answer (grade THIS answer only):
+{target_answer}
+
+First complete this checklist for the TARGET only (yes/no for each):
+1) Addresses the main scientific idea required by the question?
+2) Includes the key fact(s) in the reference (not merely related language)?
+3) Contains no contradiction of the science?
+4) Complete enough (not missing a required part of the answer)?
+
+Then map:
+- all yes -> correct
+- some yes but missing required part -> partially_correct_incomplete
+- contradicts science -> contradictory
+- on-topic but fails the question -> irrelevant
+- off-topic / no science content -> non_domain
+
+Return ONLY this JSON:
+{"label": "...", "confidence": 0.0, "brief_reason": "..."}
